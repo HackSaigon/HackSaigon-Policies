@@ -1,4 +1,4 @@
-# MLH Policies
+# HackSaigon policies (Modified from MLH policies)
 
 This serves as a changelog to the official MLH Policies.
 
