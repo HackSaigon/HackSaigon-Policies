@@ -4,7 +4,7 @@
 
 *This notice should be a required acknowledgement on your event registration.*
 
-**Code of Conduct:** "I have read and agree to the [HackSaigon Code of Conduct](code-of-conduct-hs.md)."
+**Code of Conduct:** "I have read and agree to the [HackSaigon Code of Conduct](code-of-conduct.md)."
 
 ## HackSaigon Terms & Conditions Notice
 
