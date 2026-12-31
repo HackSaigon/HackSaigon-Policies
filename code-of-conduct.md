@@ -61,7 +61,7 @@ If you feel uncomfortable or think there may be a potential violation of this co
 Reports go to the HackSaigon incident response team.
 
 - **Email:** conduct@hacksaigon.org
-- **Discord / chat server:** message any member with the [@HackSaigon Lead Staff] role privately
+- **Discord / chat server:** message any member with the [@HackSaigon Staff] role privately
 - **During live events:** message the HackSaigon Staff in the event's help channel or call, and ask to be moved to a private room
 
 When reporting, it helps to include screenshots, usernames, the channel or call where it happened, and the approximate time with your time zone. You can still report without these.
