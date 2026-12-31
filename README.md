@@ -8,10 +8,10 @@ HackSaigon's published legal policies are available at <https://hacksaigon.org/#
 Contained within are:
 
 -   [Cheating Response](cheating-response.md)
--   [Code of Conduct](code-of-conduct-hs.md)
+-   [Code of Conduct](code-of-conduct.md)
 -   [Community Values](community-values-hs.md)
 -   [Contest Terms](contest-terms-hs.md)
--   [Disiplinary Action Policy](disciplinary-action-policy-hs.md)
+-   [Disciplinary Action Policy](disciplinary-action-policy-hs.md)
 -   [Incident Response Procedure](incident-response-hs.md)
 -   [Participant Notices and Agreements](participant-notices-and-agreements-hs.md)
 -   [Privacy Policy](privacy-policy-hs.md)

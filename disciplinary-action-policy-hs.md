@@ -38,6 +38,6 @@ Appeals will be reviewed by members of the HackSaigon team who were not involved
 
 ## Changes to This Policy
 
-HackSaigon reserves the right to revise, make exceptions to, or otherwise amend these policies in whole or in part. If you have any questions regarding these policies, please contact HackSaigon by email at **conduct@hacksaigon.org**.
+HackSaigon reserves the right to revise, make exceptions to, or otherwise amend these policies in whole or in part. If you have any questions regarding these policies, please contact HackSaigon by email at **contact@hacksaigon.org**.
 
-This document was last updated on: October 30, 2026
+This document was last updated on: January 1, 2027

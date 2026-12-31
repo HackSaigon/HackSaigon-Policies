@@ -1,17 +1,17 @@
 # HackSaigon Cheating Response Guide
-The following is a guide of actions to be taken in the case of suspected or alleged cheating at a hackathon. To ensure fairness and uphold the spirit of hacking, Hacksaigon follow MLH's process for reviewing projects when concerns about authenticity arise. 
+The following is a guide of actions to be taken in the case of suspected or alleged cheating at a hackathon. To ensure fairness and uphold the spirit of hacking, HackSaigon follows the process below for reviewing projects when concerns about authenticity arise. 
 
 **Concerns about potential cheating must be handled discreetly.** Please refrain from making public accusations about suspected cheating on Discord, Slack, Reddit, or any other public forum. Public accusations, doxxing, encouraging others to target a team ("brigading"), or "witch hunts" can severely damage the event's atmosphere and unfairly harm individuals, especially if the investigation ultimately finds no evidence of cheating. 
 
 ## Contact HackSaigon Staff
-HackSaigon Team Lead should be reachable through the event’s communication platform (Discord). Hack Saigon Lead is responsible for addressing accusations of cheating and following MLH's procedures. If someone comes to you with a concern, you should politely connect them with your team lead for further resolution. 
+The HackSaigon Team Lead can be reached through the event’s communication platform (Discord) and is responsible for addressing accusations of cheating and following this guide. If someone comes to you with a concern, you should politely connect them with your team lead for further resolution. 
 
-Below are the rough steps that MLHers will go through. 
+Below are the rough steps that HackSaigon Staff will go through. 
 
 
 
 ## Investigation
-HackSaigon Board of Heads will review the project in question themselves to evaluate its authenticity. They will ask the team questions as necessary, such as those available [in the MLH's guide](https://guide.mlh.io/general-information/judging-and-submissions/cheating-check). 
+HackSaigon Board of Heads will review the project in question themselves to evaluate its authenticity. They will ask the team questions as necessary, such as how the project was built, who worked on which parts, and what existed before the event started. 
 
 Please keep in mind that submission platforms have additional information that may not be available on the public project listing. Extra submission questions not visible to the public may be used for extra context when completing the investigation. 
 
@@ -20,8 +20,8 @@ While the codebase needs to be visible, it can (and should!) protect sensitive i
 ## Response 
 HackSaigon Board of Heads will make a decision and work with your team to ensure everyone is in agreement about it. They may then choose to hide the project from the submission platform or remove the project from judging. 
 
-Regardless of their immediate resolution, the HackSaigon Lead will centralize their response by notifying HackSaigon Board of Heads (conduct@hacksaigon.org). After HackSaigon does a full investigation, which may involve reaching out to the hacker post-event, MLH may additionally issue a warning or ban depending on severity and history. Hackers who repeatedly cheat or attempt to do so are permanently banned from participation in HackSaigon hackathons. 
+Regardless of their immediate resolution, the HackSaigon Lead will centralize their response by notifying HackSaigon Board of Heads (conduct@hacksaigon.org). After HackSaigon does a full investigation, which may involve reaching out to the hacker post-event, HackSaigon may additionally issue a warning or ban depending on severity and history. Hackers who repeatedly cheat or attempt to do so are permanently banned from participation in HackSaigon hackathons. 
 
 If a project is reported post-event and found to be cheating after the investigation is concluded, the hacker/s may be asked to return the prize/s, and a new winner will be picked. 
 
-Last Revised: 2026-30-10
+Last Revised: 2027-01-01
