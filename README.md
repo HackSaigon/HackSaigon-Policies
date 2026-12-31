@@ -1,4 +1,4 @@
-# HackSaigon Policies
+# HackSaigon policies (Modified from MLH policies)
 
 The documents in this repository are adapted from the MLH Policies (https://github.com/MLH/mlh-policies) by Major League Hacking, which are licensed under CC BY-SA 4.0. Modifications were made to tailor the policies for our event. We are not affiliated with, supported by, sponsored by, or part of Major League Hacking (MLH) in any way. These adapted versions are also licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/.
 
