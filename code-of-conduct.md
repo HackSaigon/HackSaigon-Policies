@@ -60,12 +60,12 @@ If you feel uncomfortable or think there may be a potential violation of this co
 
 Reports go to the HackSaigon incident response team.
 
-- **Email:** contact@hacksaigon.com
+- **Email:** conduct@hacksaigon.org
 - **Discord / chat server:** message any member with the [@HackSaigon Lead Staff] role privately
 - **During live events:** message the HackSaigon Staff in the event's help channel or call, and ask to be moved to a private room
 
 When reporting, it helps to include screenshots, usernames, the channel or call where it happened, and the approximate time with your time zone. You can still report without these.
 
-HackSaigon reserves the right to revise, make exceptions to, or otherwise amend these policies in whole or in part. If you have any questions regarding these policies, please contact HackSaigon by email at [contact@hacksaigon.com](mailto:contact@hacksaigon.org).
+HackSaigon reserves the right to revise, make exceptions to, or otherwise amend these policies in whole or in part. If you have any questions regarding these policies, please contact HackSaigon by email at [conduct@hacksaigon.org](mailto:conduct@hacksaigon.org).
 
 This document was last updated on: October 30, 2026

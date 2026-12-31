@@ -20,7 +20,7 @@ While the codebase needs to be visible, it can (and should!) protect sensitive i
 ## Response 
 HackSaigon Board of Heads will make a decision and work with your team to ensure everyone is in agreement about it. They may then choose to hide the project from the submission platform or remove the project from judging. 
 
-Regardless of their immediate resolution, the HackSaigon Lead will centralize their response by notifying HackSaigon Board of Heads (contact@hacksaigon.org). After HackSaigon does a full investigation, which may involve reaching out to the hacker post-event, MLH may additionally issue a warning or ban depending on severity and history. Hackers who repeatedly cheat or attempt to do so are permanently banned from participation in HackSaigon hackathons. 
+Regardless of their immediate resolution, the HackSaigon Lead will centralize their response by notifying HackSaigon Board of Heads (conduct@hacksaigon.org). After HackSaigon does a full investigation, which may involve reaching out to the hacker post-event, MLH may additionally issue a warning or ban depending on severity and history. Hackers who repeatedly cheat or attempt to do so are permanently banned from participation in HackSaigon hackathons. 
 
 If a project is reported post-event and found to be cheating after the investigation is concluded, the hacker/s may be asked to return the prize/s, and a new winner will be picked. 
 

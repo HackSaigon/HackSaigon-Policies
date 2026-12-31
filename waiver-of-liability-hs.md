@@ -1,10 +1,12 @@
 # HackSaigon Waiver of Liability and Hold Harmless Agreement
 
+HackSaigon's published legal policies are available at <https://hacksaigon.org/#legal>.
+
 *Please indicate that you have read and agree to this Waiver of Liability before participating in HackSaigon.*
 
 ## 1. Release and Waiver
 
-I hereby **RELEASE, WAIVE, DISCHARGE, AND COVENANT NOT TO SUE** HackSaigon and its organizers, officers, volunteers, agents, and employees (together, the **"RELEASEES"**) from any and all liability, claims, demands, actions, and causes of action whatsoever arising out of or related to any loss, damage, or injury that may be sustained by me, or to any property, devices, accounts, or data belonging to me, while participating in HackSaigon or while using any website, platform, software, or online service connected with the event (together, the **"Event Platforms"**), **REGARDLESS OF WHETHER SUCH LOSS IS CAUSED BY THE NEGLIGENCE OF THE RELEASEES** or otherwise, and regardless of whether such liability arises in tort, contract, strict liability, or otherwise, to the fullest extent allowed by law.
+I hereby **RELEASE, WAIVE, DISCHARGE, AND COVENANT NOT TO SUE** HackSaigon, its fiscal sponsor [VietChallenge, Inc.](https://vietchallenge.org/), and their respective organizers, officers, directors, volunteers, agents, and employees (together, the **"RELEASEES"**) from any and all liability, claims, demands, actions, and causes of action whatsoever arising out of or related to any loss, damage, or injury that may be sustained by me, or to any property, devices, accounts, or data belonging to me, while participating in HackSaigon or while using any website, platform, software, or online service connected with the event (together, the **"Event Platforms"**), **REGARDLESS OF WHETHER SUCH LOSS IS CAUSED BY THE NEGLIGENCE OF THE RELEASEES** or otherwise, and regardless of whether such liability arises in tort, contract, strict liability, or otherwise, to the fullest extent allowed by law.
 
 ## 2. Acknowledgment of Risks
 
@@ -30,7 +32,7 @@ It is my express intent that this Waiver and Hold Harmless Agreement shall bind 
 
 ## 7. Governing Law and Venue
 
-I agree that this Waiver of Liability and Hold Harmless Agreement shall be construed in accordance with the laws of \[jurisdiction to be added\], and that any mediation, suit, or other proceeding must be filed or entered into only in \[jurisdiction and courts to be added\].
+I agree that this Waiver of Liability and Hold Harmless Agreement shall be construed in accordance with the laws of the Commonwealth of Massachusetts, United States, and that any mediation, suit, or other proceeding must be filed or entered into only in the state or federal courts located in the Commonwealth of Massachusetts, United States.
 
 ## 8. Severability
 

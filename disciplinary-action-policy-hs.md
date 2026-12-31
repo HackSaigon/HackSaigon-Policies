@@ -32,12 +32,12 @@ In the interest of privacy, HackSaigon will not disclose the reason for a Tempor
 
 ## Appeals
 
-Participants may appeal a Temporary Suspension or Permanent Ban by submitting a written request by email to **contact@hacksaigon.org** with "\[Appeal\]" in the subject line, attaching any relevant evidence, such as screenshots, message logs, or a written explanation. Appeals should be submitted within 7 days of the date of the notification email.
+Participants may appeal a Temporary Suspension or Permanent Ban by submitting a written request by email to **conduct@hacksaigon.org** with "\[Appeal\]" in the subject line, attaching any relevant evidence, such as screenshots, message logs, or a written explanation. Appeals should be submitted within 7 days of the date of the notification email.
 
 Appeals will be reviewed by members of the HackSaigon team who were not involved in the original decision where possible. We will respond in writing, and the outcome of an appeal is final.
 
 ## Changes to This Policy
 
-HackSaigon reserves the right to revise, make exceptions to, or otherwise amend these policies in whole or in part. If you have any questions regarding these policies, please contact HackSaigon by email at **contact@hacksaigon.org**.
+HackSaigon reserves the right to revise, make exceptions to, or otherwise amend these policies in whole or in part. If you have any questions regarding these policies, please contact HackSaigon by email at **conduct@hacksaigon.org**.
 
 This document was last updated on: October 30, 2026

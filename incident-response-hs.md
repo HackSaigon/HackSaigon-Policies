@@ -14,7 +14,7 @@ Participants can reach HackSaigon Staff by:
 
 ## Contact the HackSaigon Incident Response Team
 
-If you cannot reach HackSaigon Staff on the event platform, immediately contact the HackSaigon Incident Response Team by email at **contact@hacksaigon.org**. If you do reach a Staff member, they will escalate the report to the Incident Response Team themselves. Anyone may report anonymously.
+If you cannot reach HackSaigon Staff on the event platform, immediately contact the HackSaigon Incident Response Team by email at **conduct@hacksaigon.org**. If you do reach a Staff member, they will escalate the report to the Incident Response Team themselves. Anyone may report anonymously.
 
 Below are the rough steps that HackSaigon Staff will go through.
 
@@ -67,6 +67,6 @@ If participants express distress or anger about an incident and its handling:
 
 - Acknowledge their feelings and sincerely express regret that their experience was negatively affected by the incident.
 - Reassure them that such matters are taken seriously and that appropriate steps are being taken or have been taken, respecting the privacy of those involved.
-- If they wish to provide further feedback or discuss their concerns in more detail, offer them clear channels to do so by speaking further with HackSaigon Staff when appropriate, or encouraging them to provide written feedback by email to **contact@hacksaigon.org** so their concerns can be addressed.
+- If they wish to provide further feedback or discuss their concerns in more detail, offer them clear channels to do so by speaking further with HackSaigon Staff when appropriate, or encouraging them to provide written feedback by email to **conduct@hacksaigon.org** so their concerns can be addressed.
 
 Last Revised: 2026-10-30

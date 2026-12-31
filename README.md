@@ -3,6 +3,8 @@
 The documents in this repository are adapted from the MLH Policies (https://github.com/MLH/mlh-policies) by Major League Hacking, which are licensed under CC BY-SA 4.0. Modifications were made to tailor the policies for our event. We are not affiliated with, supported by, sponsored by, or part of Major League Hacking (MLH) in any way. These adapted versions are also licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/.
 
 
+HackSaigon's published legal policies are available at <https://hacksaigon.org/#legal>.
+
 Contained within are:
 
 -   [Cheating Response](cheating-response.md)
